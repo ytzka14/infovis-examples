@@ -103,7 +103,9 @@ src/
 ---
 
 *Built for Information Visualization and Visual Analytics (M1522.000500), Seoul National University*
+
 *By Min Hyeong Kim, SNU HCIL*
+
 *Updated for 2025 Fall Semester*
 
 ---
