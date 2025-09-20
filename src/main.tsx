@@ -16,6 +16,7 @@ import JavaScript2 from './pages/javascript/JavaScript2.jsx'
 // Individual project pages
 import D3DataJoin from './pages/d3/data-join/App.jsx'
 import D3Scatterplot from './pages/d3/scatterplot/App.jsx'
+import D3ScatterplotBrushing from './pages/d3/scatterplot-brushing/App.jsx'
 import D3SVG from './pages/d3/svg/App.jsx'
 import ReactComponents from './pages/react-basics/components/App.jsx'
 import ReactProps from './pages/react-basics/props/App.jsx'
@@ -36,6 +37,7 @@ createRoot(document.getElementById('root')!).render(
         {/* D3 examples */}
         <Route path="/d3/data-join" element={<D3DataJoin />} />
         <Route path="/d3/scatterplot" element={<D3Scatterplot />} />
+        <Route path="/d3/scatterplot-brushing" element={<D3ScatterplotBrushing />} />
         <Route path="/d3/svg" element={<D3SVG />} />
         
         {/* React examples */}

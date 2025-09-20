@@ -60,6 +60,22 @@ function D3Index() {
             <h3 style={{ margin: '0 0 5px 0' }}>Scatterplot</h3>
             <p style={{ margin: 0, color: '#666' }}>Interactive scatterplot visualization with data points</p>
           </Link>
+          
+          <Link 
+            to="/d3/scatterplot-brushing"
+            style={{ 
+              padding: '15px', 
+              backgroundColor: '#f8f9fa', 
+              border: '1px solid #ddd', 
+              borderRadius: '8px', 
+              textDecoration: 'none', 
+              color: '#333',
+              display: 'block'
+            }}
+          >
+            <h3 style={{ margin: '0 0 5px 0' }}>Scatterplot with Brushing</h3>
+            <p style={{ margin: 0, color: '#666' }}>Scatterplot with brush selection linked to a data table</p>
+          </Link>
         </div>
       </div>
     </div>
